@@ -10,7 +10,7 @@
     "production": "node cluster.js"
   },
   "dependencies": {
-    "ws": "^8.14.2"
+    "ws": "^8.20.1"
   },
   "keywords": ["game", "multiplayer", "physics", "websocket"],
   "author": "",
